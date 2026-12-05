@@ -1,37 +1,27 @@
 # Navin Hardware Kharora — demo shop
 
-A responsive, browser-only prototype for a local hardware/building-materials shop. It includes a customer catalog/cart/order-request flow and an admin product/stock/discount dashboard.
+Responsive white-and-maroon premium storefront with a light/dark theme switch, customer catalog/cart/order-request flow, and a demo admin dashboard.
 
 ## Run locally
 
-No account, domain, database, or installation is required for this prototype. Download/clone this repository and open `index.html` in a recent browser. For best results, serve the folder with any static web server (for example `python -m http.server 8000`) and open `http://localhost:8000`.
+Open `index.html` in a recent browser, or serve this folder using a static server such as `python -m http.server 8000` and visit `http://localhost:8000`.
 
 ## Demo admin login
 
 - Username: `admin`
 - Password: `admin123`
 
-This is deliberately a **local demo only**. The credential is visible in the frontend source and is not secure. Do not publish this demo as a live shop, collect real customer information, or reuse this password. A real release needs server-side authentication, a database with access controls, secure hosting/HTTPS, backups, and a production admin account with a strong unique password.
+This frontend-only credential is visible in the source and is not secure. Do not use it for a live shop or collect real customer information with this demo.
 
-## What works in the demo
+## Demo features
 
-- Product catalog, category filters, search, sorting, discount price, availability and stock indicators.
-- Admin can add/edit/delete products, set price, discount, stock and units, or mark availability as untracked.
-- Cart quantity controls and a customer order-request form.
-- Checkout offers cash-on-delivery/shop and UPI-after-shop-confirmation as **payment preferences**; it does not collect payment.
-- Card/online UPI gateway option is visibly marked “Coming soon” and disabled until a real payment provider is integrated.
-- Orders are saved in the current browser and shown in the admin panel; they are not sent to the shop.
-- Data is stored in this browser's `localStorage`; clearing browser data resets it. Admin login session is temporary.
-- Initial catalog is sample data. Update sample prices, stock and descriptions before showing the prototype to customers.
+- White + maroon premium appearance with a light/dark theme preference saved in the current browser.
+- Larger responsive product cards, category shortcuts, search, sorting, discounts and availability labels.
+- Admin can add/edit/delete sample products and set price, discount, stock and units.
+- Checkout offers cash-on-delivery/shop and UPI-after-shop-confirmation as payment preferences.
+- The online card/UPI gateway is marked “Coming soon”: no payment is currently collected.
+- Customer order requests and catalog data are stored only in this browser's local storage; they are not sent to the shop and do not sync across devices.
 
-## Important limitations before going live
+## Before launch
 
-This prototype does not have a backend, shared inventory, real online payment, live order notifications, delivery tracking, WhatsApp integration, or automatic calls. Different devices/browsers do not share data. Order submission only creates a local demo request. A real WhatsApp/call integration should use an official provider and contact customers only with their clear consent. The email and phone shown in the footer are testing placeholders; replace them with verified shop contact details. Sample prices are illustrative only and must be confirmed by Navin Hardware.
-
-## Suggested production path
-
-1. Set up a real backend/database and secure admin authentication (for example Supabase with row-level security).
-2. Add verified shop address, phone, delivery radius/charges, product photos and accurate catalog.
-3. Integrate an approved payment provider only if online payment is needed; otherwise keep order requests for shop confirmation.
-4. Configure a domain and static/app hosting, HTTPS, privacy notice, order policies, backups and monitoring.
-5. Add WhatsApp Business notifications only after the business account and customer consent flow are set up.
+Sample prices/stock and the demo phone number must be replaced with verified shop details. Production needs secure server-side admin auth, database/shared inventory, HTTPS, backups, order notifications and an approved payment provider integration. Do not put secret keys in frontend files. Contact customers only with clear consent.

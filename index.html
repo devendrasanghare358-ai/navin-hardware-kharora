@@ -3,17 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#183b2c">
+  <meta name="theme-color" content="#6f1830">
   <title>Navin Hardware Kharora | Ghar banane ka bharosa</title>
   <meta name="description" content="Kharora ka hardware, cement, sariya, paints, tiles aur ghar banane ka zaroori saman online dekhein.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="premium.css">
 </head>
 <body>
   <div class="announcement">Kharora aur aas-paas delivery available <span>·</span> Order request bhejein, dukaan se confirmation paayein</div>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Navin Hardware home"><span class="brand-mark">NH</span><span><strong>Navin Hardware</strong><small>Kharora · Ghar banane ka bharosa</small></span></a>
     <nav><a href="#categories">Categories</a><a href="#catalog">Samaan</a><a href="#about">Contact</a></nav>
-    <div class="top-actions"><button class="button button-quiet" id="admin-open">⚙ Admin</button><button class="button button-dark" id="cart-open">🛒 Cart <span id="cart-count" class="count">0</span></button></div>
+    <div class="top-actions"><button class="button button-quiet theme-toggle" id="theme-toggle" type="button" aria-label="Dark theme on karein" title="Theme badlein"><span class="theme-icon">🌙</span><span class="theme-label">Dark</span></button><button class="button button-quiet" id="admin-open">⚙ Admin</button><button class="button button-dark" id="cart-open">🛒 Cart <span id="cart-count" class="count">0</span></button></div>
   </header>
   <main id="home">
     <section class="hero"><div class="hero-copy"><span class="eyebrow"><i></i> KHARORA KA APNA HARDWARE STORE</span><h1>Ghar banane ka<br><em>har zaroori samaan.</em></h1><p>Cement aur sariya se lekar paints, tiles aur plumbing tak—samaan dekhein, cart mein daalein aur order request bhejein.</p><div class="hero-actions"><a class="button button-lime" href="#catalog">Samaan dekhein <span>→</span></a><a class="hero-link" href="#categories">Categories explore karein ↓</a></div><div class="hero-points"><span>✓ Saaf rate</span><span>✓ Local delivery</span><span>✓ Dukaan se confirmation</span></div></div><div class="hero-art" aria-label="Ghar aur construction ka illustration"><div class="art-glow"></div><div class="art-label label-top">BUILD<br>BETTER</div><div class="art-house"><div class="art-roof"></div><div class="art-body"><span class="art-window"></span><span class="art-door"></span></div></div><div class="art-bag bag-cement"><b>OPC</b><small>CEMENT</small></div><div class="art-bag bag-paint"><b>COLOR</b><small>PAINT</small></div><div class="art-sticker">QUALITY<br>FIRST</div></div></section>
@@ -28,6 +29,7 @@
   <div class="overlay hidden" id="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title"><div class="dialog cart-dialog"><div class="dialog-head"><div><span class="eyebrow">ORDER SUMMARY</span><h2 id="cart-title">Aapka cart</h2></div><button class="icon-button" data-close="cart-modal" aria-label="Band karein">×</button></div><div id="cart-items"></div><div class="cart-total"><span>Estimated total</span><strong id="cart-total">₹0</strong></div><p class="fine-print">Final rate, stock, tax aur delivery charge dukaan se confirm hoga.</p><form id="checkout-form" class="checkout-form"><h3>Order details</h3><div class="form-grid"><label>Aapka naam<input name="name" required maxlength="80" placeholder="Naam"></label><label>Phone number<input name="phone" required inputmode="tel" pattern="[0-9+() -]{8,18}" placeholder="Mobile number"></label><label class="wide">Delivery address<textarea name="address" required rows="2" placeholder="Area, landmark, Kharora"></textarea></label></div><div class="payment-box"><div class="payment-title"><div><b>Payment preference</b><small>Payment abhi nahi li ja rahi hai</small></div><span>🔒 Secure confirmation</span></div><label class="payment-option"><input type="radio" name="payment" value="cod" checked><span class="payment-symbol">💵</span><span><b>Cash on delivery / shop par</b><small>Order confirm hone par payment karein</small></span><i></i></label><label class="payment-option"><input type="radio" name="payment" value="upi-confirm"><span class="payment-symbol">📱</span><span><b>UPI — dukaan se details lekar</b><small>Shop confirmation ke baad UPI/QR se pay karein</small></span><i></i></label><label class="payment-option disabled-option" title="Payment gateway abhi connect nahi hai"><input type="radio" name="payment" value="online" disabled><span class="payment-symbol">💳</span><span><b>Online card/UPI payment</b><small>Gateway setup ke baad available hoga</small></span><i class="coming-soon">Coming soon</i></label><p class="payment-note">Abhi website par online payment gateway connect nahi hai. Order bhejne se payment nahi hoti.</p></div><label class="check-label"><input name="contactConsent" type="checkbox"><span>Mujhe is order ke baare mein phone/WhatsApp par sampark kiya ja sakta hai.</span></label><button class="button button-dark full-width" type="submit">Order request bhejein <span>→</span></button></form></div></div>
   <div class="overlay hidden" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-title"><div class="dialog admin-dialog"><div class="dialog-head"><div><span class="eyebrow">STORE MANAGEMENT</span><h2 id="admin-title">Admin dashboard</h2></div><button class="icon-button" data-close="admin-modal" aria-label="Band karein">×</button></div><div id="admin-content"></div></div></div>
   <div class="toast hidden" id="toast" role="status"></div>
+  <script src="theme.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
