@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b2c">
+  <title>Navin Hardware Kharora | Ghar banane ka bharosa</title>
+  <meta name="description" content="Kharora ka hardware, paints, tiles aur ghar banane ka zaroori saman. Rate, stock aur order ki jankari.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Navin Hardware home">
+      <span class="brand-mark">NH</span><span><strong>Navin Hardware</strong><small>Kharora · Ghar banane ka bharosa</small></span>
+    </a>
+    <nav><a href="#catalog">Samaan</a><a href="#about">Hamare baare mein</a></nav>
+    <div class="top-actions"><button class="button button-quiet" id="admin-open">Admin login</button><button class="button button-dark" id="cart-open">Cart <span id="cart-count" class="count">0</span></button></div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">KHARORA KA APNA HARDWARE STORE</span><h1>Ghar banane ka<br><em>har zaroori samaan.</em></h1><p>Cement aur sariya se lekar paints, tiles aur plumbing tak—apne ghar ya construction site ke liye saman dekhein aur order bhejein.</p><div class="hero-actions"><a class="button button-lime" href="#catalog">Samaan dekhein <span>↓</span></a><span class="delivery-note">📍 Kharora aur aas-paas delivery</span></div></div>
+      <div class="hero-art" aria-label="Building materials illustration"><div class="sun"></div><div class="house"><div class="roof"></div><div class="house-body"><div class="window"></div><div class="door"></div></div></div><div class="bag bag-one">CEMENT</div><div class="bag bag-two">PAINT</div><div class="hero-stamp">QUALITY<br>FIRST</div></div>
+    </section>
+    <section class="trust-row"><div><b>01</b><span>Ghar banane ka saman</span></div><div><b>02</b><span>Saaf rate aur discount</span></div><div><b>03</b><span>Order seedha dukaan par</span></div><div><b>04</b><span>Kharora local delivery</span></div></section>
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading"><div><span class="eyebrow">HAMARA CATALOG</span><h2>Apna saman chunein</h2><p>Stock aur rate dukaan ke admin dwara update kiye jaate hain.</p></div><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Samaan dhoondhein..." aria-label="Samaan dhoondhein"></label></div>
+      <div class="filters" id="filters"></div>
+      <div id="product-grid" class="product-grid"></div>
+      <div id="empty-products" class="empty-state hidden"><span>📦</span><h3>Abhi is category mein saman nahi hai</h3><p>Admin dashboard se products add kiye ja sakte hain.</p></div>
+    </section>
+    <section class="callout" id="about"><div><span class="eyebrow">NAVIN HARDWARE KHARORA</span><h2>Naya ghar? Renovation? Samaan ek hi jagah.</h2><p>Apni zaroorat ka order bhejein. Hum availability, delivery aur final bill confirm karne ke liye aapse sampark karenge.</p></div><a class="button button-lime" href="#catalog">Catalog dekhein ↗</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">NH</span><span><strong>Navin Hardware</strong><small>Kharora</small></span></a><p>Demo store · Kharora, Chhattisgarh</p><p><a href="mailto:devendrasanghare@gmail.com">devendrasanghare@gmail.com</a> · Phone: <span class="muted">0000000000 (demo)</span></p><small>Rates aur stock demo browser mein save hote hain. Order abhi demo hai; payment/delivery confirm dukaan se hoga.</small></footer>
+
+  <div class="overlay hidden" id="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title"><div class="dialog cart-dialog"><div class="dialog-head"><div><span class="eyebrow">YOUR ORDER</span><h2 id="cart-title">Aapka cart</h2></div><button class="icon-button" data-close="cart-modal" aria-label="Band karein">×</button></div><div id="cart-items"></div><div class="cart-total"><span>Estimated total</span><strong id="cart-total">₹0</strong></div><p class="fine-print">Final rate, stock aur delivery charge dukaan se confirm hoga.</p><form id="checkout-form" class="checkout-form"><h3>Order details</h3><label>Aapka naam<input name="name" required maxlength="80" placeholder="Naam"></label><label>Phone number<input name="phone" required inputmode="tel" pattern="[0-9+() -]{8,18}" placeholder="Mobile number"></label><label>Delivery address<textarea name="address" required rows="2" placeholder="Area, landmark, Kharora"></textarea></label><label class="check-label"><input name="contactConsent" type="checkbox"><span>Mujhe is order ke baare mein phone/WhatsApp par sampark kiya ja sakta hai.</span></label><button class="button button-dark full-width" type="submit">Order request bhejein</button></form></div></div>
+  <div class="overlay hidden" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-title"><div class="dialog admin-dialog"><div class="dialog-head"><div><span class="eyebrow">STORE MANAGEMENT</span><h2 id="admin-title">Admin dashboard</h2></div><button class="icon-button" data-close="admin-modal" aria-label="Band karein">×</button></div><div id="admin-content"></div></div></div>
+  <div class="toast hidden" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
