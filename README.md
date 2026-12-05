@@ -15,9 +15,11 @@ This is deliberately a **local demo only**. The credential is visible in the fro
 
 ## What works in the demo
 
-- Product catalog, category filters, search, discount price, availability and stock indicators.
-- Admin can add/edit/delete products, set price, discount, stock and units, or mark stock as untracked.
+- Product catalog, category filters, search, sorting, discount price, availability and stock indicators.
+- Admin can add/edit/delete products, set price, discount, stock and units, or mark availability as untracked.
 - Cart quantity controls and a customer order-request form.
+- Checkout offers cash-on-delivery/shop and UPI-after-shop-confirmation as **payment preferences**; it does not collect payment.
+- Card/online UPI gateway option is visibly marked “Coming soon” and disabled until a real payment provider is integrated.
 - Orders are saved in the current browser and shown in the admin panel; they are not sent to the shop.
 - Data is stored in this browser's `localStorage`; clearing browser data resets it. Admin login session is temporary.
 - Initial catalog is sample data. Update sample prices, stock and descriptions before showing the prototype to customers.
