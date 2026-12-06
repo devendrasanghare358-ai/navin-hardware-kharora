@@ -9,19 +9,15 @@ Open `index.html` in a recent browser, or serve this folder using a static serve
 ## Demo admin login
 
 - Username: `admin`
-- Password: `admin123`
+- Default password: `admin123`
 
-This frontend-only credential is visible in the source and is not secure. Do not use it for a live shop or collect real customer information with this demo.
+After login, a **Change demo password** form appears in the admin panel. Password changes are stored only in that browser's local storage; they do not sync across devices and do not provide real security. If browser site data is cleared, it resets to `admin123`.
 
-## Demo features
+## Demo features and limitations
 
 - White + maroon premium appearance with a light/dark theme preference saved in the current browser.
-- Larger responsive product cards, category shortcuts, search, sorting, discounts and availability labels.
-- Admin can add/edit/delete sample products and set price, discount, stock and units.
-- Checkout offers cash-on-delivery/shop and UPI-after-shop-confirmation as payment preferences.
-- The online card/UPI gateway is marked “Coming soon”: no payment is currently collected.
-- Customer order requests and catalog data are stored only in this browser's local storage; they are not sent to the shop and do not sync across devices.
-
-## Before launch
-
-Sample prices/stock and the demo phone number must be replaced with verified shop details. Production needs secure server-side admin auth, database/shared inventory, HTTPS, backups, order notifications and an approved payment provider integration. Do not put secret keys in frontend files. Contact customers only with clear consent.
+- Responsive product cards, category shortcuts, search, sorting, discounts and availability labels.
+- Admin can manage sample products and set price, discount, stock and units.
+- Checkout offers cash-on-delivery/shop and UPI-after-shop-confirmation as payment preferences; no payment is collected.
+- Catalog, orders and demo admin password are browser-local only; they do not sync across devices. The password is visible/controllable by a user of the browser and must not be used for a live shop.
+- Production needs secure server-side admin authentication, a shared database, HTTPS, backups, order notifications and an approved payment provider integration. Never place secret keys in frontend files.
